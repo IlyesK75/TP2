@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TP2 - Calculateur de coefficient de traînée</title>
+  <link rel="stylesheet" href="../../node_modules/bootstrap/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="container py-5">
+    <h1 class="text-center mb-4">Calculateur de coefficient de traînée (CD)</h1>
+
+    <div class="row g-4 align-items-stretch">
+      <section class="col-md-4">
+        <div class="card h-100">
+          <div class="card-header fw-bold">Définition des forces</div>
+          <div class="card-body" id="definitionForces" aria-live="polite">
+            Chargement des définitions...
+          </div>
+        </div>
+      </section>
+
+      <section class="col-md-8">
+        <form id="formCalcul" class="card card-body" novalidate>
+          <div class="mb-3">
+            <label for="flap" class="form-label">Position des volets (Flap)</label>
+            <select id="flap" class="form-select">
+              <option value="">Sélectionner une valeur de flap</option>
+              <option value="0">0</option>
+              <option value="20">20</option>
+              <option value="45">45</option>
+            </select>
+            <div class="invalid-feedback">Sélectionnez une position des volets.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="mach" class="form-label">Nombre de Mach (M)</label>
+            <input type="number" id="mach" class="form-control" min="0" max="0.85" step="any" placeholder="Entre 0 et 0.85">
+            <div class="invalid-feedback">Entrez un nombre entre 0 et 0.85.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="cl" class="form-label">Coefficient de portance (Cl)</label>
+            <input type="number" id="cl" class="form-control" min="0.2" max="1.2" step="any" placeholder="Entre 0.2 et 1.2">
+            <div class="invalid-feedback">Entrez un nombre entre 0.2 et 1.2.</div>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100">Calculer</button>
+        </form>
+      </section>
+    </div>
+
+    <section class="resultat mt-4 p-4 text-center" aria-live="polite">
+      <h2>Résultat</h2>
+      <p id="resultatCD" class="mb-0">Le résultat s'affichera ici.</p>
+    </section>
+  </main>
+</body>
+</html>
