@@ -1,0 +1,18 @@
+Nom : À compléter
+
+Fonctionnement du projet
+- Le projet contient deux exercices indépendants de JavaScript et HTML.
+- Le serveur Apache/PHP est démarré avec Docker Compose et expose les API sur http://localhost:8080.
+- Exercice 1 : les paramètres de la grille sont récupérés dans params_grille_nombres.php. Lodash génère les nombres aléatoires.
+- Exercice 2 : les coefficients sont récupérés dans data_cdp_k.php et les définitions des forces dans definition_forces.php.
+- Les deux exercices utilisent Bootstrap pour la mise en page.
+
+Avant de lancer le projet
+- Installer les dépendances avec npm install --no-save --package-lock=false bootstrap@5.3.8 lodash@4.17.21.
+- Démarrer le serveur depuis le dossier tp2 avec docker compose up -d --build.
+- Ouvrir chaque fichier index.html avec Live Server.
+- Utiliser Firefox Developer pour les vérifications.
+
+Remarque
+- Remplacer « À compléter » par le nom de l'étudiant avant la remise.
+- Les dossiers node_modules ne doivent pas être remis. Les dépendances doivent être installées sur l'ordinateur avant les tests.
